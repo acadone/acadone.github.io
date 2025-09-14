@@ -1,0 +1,206 @@
+/* General Reset and Base Styles */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+/* Top Navigation */
+.top-nav {
+  background-color: #4CAF50;
+  padding: 10px 20px;
+}
+
+.top-nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.top-nav ul li {
+  position: relative;
+  margin-left: 20px;
+}
+
+.top-nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.top-nav ul li a:hover {
+  color: #333;
+}
+
+/* Dropdown Menu */
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  background: white;
+  top: 100%;
+  left: 0;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  min-width: 220px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.dropdown-menu li {
+  border-bottom: 1px solid #eee;
+}
+
+.dropdown-menu li:last-child {
+  border-bottom: none;
+}
+
+.dropdown-menu li a {
+  display: block;
+  padding: 10px 15px;
+  text-decoration: none;
+  color: #333;
+  font-size: 14px;
+}
+
+.dropdown-menu li a:hover {
+  background-color: #f5f5f5;
+  color: #4CAF50;
+}
+
+.dropdown:hover .dropdown-menu {
+  display: block;
+}
+
+/* Header Styles */
+header {
+  background-color: #4CAF50;
+  color: white;
+  padding: 30px 20px;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 32px;
+}
+
+header p {
+  margin: 10px 0 0;
+  font-size: 18px;
+}
+
+/* Subjects Section */
+.subjects {
+  padding: 20px;
+  max-width: 800px;
+  margin: auto;
+  background-color: #fdfdfd;
+  border-top: 2px solid #ccc;
+}
+
+.subjects h2 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 20px;
+  font-size: 24px;
+}
+
+.subjects ul {
+  list-style: none;
+  padding: 0;
+}
+
+.subjects li {
+  background-color: #ffffff;
+  border-left: 5px solid #2196F3;
+  margin: 12px 0;
+  padding: 15px 20px;
+  border-radius: 5px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 16px;
+}
+
+.subjects a {
+  background-color: #2196F3;
+  color: white;
+  text-decoration: none;
+  padding: 8px 14px;
+  border-radius: 4px;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+.subjects a:hover {
+  background-color: #1976D2;
+}
+
+/* Tutors Section */
+.tutors {
+  padding: 20px;
+  max-width: 800px;
+  margin: auto;
+  background-color: #f3f3f3;
+  border-top: 2px solid #ccc;
+}
+
+.tutors h2 {
+  text-align: center;
+  color: #333;
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.tutor-card {
+  background-color: #fff;
+  margin: 15px 0;
+  padding: 15px 20px;
+  border-left: 5px solid #4CAF50;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.tutor-card h3 {
+  margin: 0 0 5px;
+  color: #4CAF50;
+  font-size: 20px;
+}
+
+.tutor-card p {
+  margin: 3px 0;
+  font-size: 14px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 15px;
+  background-color: #eee;
+  color: #555;
+  font-size: 14px;
+}
+
+.demo-offer {
+  background-color: #fff;
+  color: #4CAF50;
+  border: 2px dashed #4CAF50;
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 20px;
+  font-weight: bold;
+  font-size: 16px;
+  border-radius: 5px;
+}
+
+.brand-name {
+  color: #F5F5DC;
+  font-weight: bold;
+}

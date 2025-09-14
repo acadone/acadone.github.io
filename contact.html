@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact Us – AcadOne</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .contact-container {
+      max-width: 700px;
+      margin: 40px auto;
+      padding: 20px;
+      background: #fff;
+      border-radius: 8px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    }
+    .contact-container h2 {
+      text-align: center;
+      color: #4CAF50;
+      margin-bottom: 25px;
+    }
+    .contact-card {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      padding: 15px;
+      border: 1px solid #eee;
+      border-radius: 6px;
+      margin-bottom: 15px;
+      background-color: #f9f9f9;
+      transition: transform 0.2s;
+    }
+    .contact-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    }
+    .contact-card i {
+      font-size: 24px;
+      color: #4CAF50;
+    }
+    .contact-card a {
+      text-decoration: none;
+      color: #333;
+      font-weight: bold;
+      font-size: 16px;
+    }
+    .contact-card a:hover {
+      color: #2196F3;
+    }
+  </style>
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <header>
+    <nav class="top-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="contact-container">
+    <h2>Get in Touch</h2>
+    
+    <div class="contact-card">
+      <i class="fas fa-phone"></i>
+      <a href="tel:+916386094263">+91-6386094263</a>
+    </div>
+
+    <div class="contact-card">
+      <i class="fab fa-whatsapp"></i>
+      <a href="https://wa.me/916386094263" target="_blank">Chat on WhatsApp</a>
+    </div>
+
+    <div class="contact-card">
+      <i class="fas fa-envelope"></i>
+      <a href="mailto:acadone2@gmail.com">acadone2@gmail.com</a>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 <span class="brand-name">AcadOne</span>. All rights reserved.</p>
+  </footer>
+</body>
+</html>
